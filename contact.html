@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact - TicketLoop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+<nav>
+    <div class="nav-container">
+        <a href="index.html">Home</a>
+        <a href="post.html">Post Ticket</a>
+        <a href="find.html">Find Ticket</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+
+<div class="form-container">
+    <h2 style="text-align:center; color:#1e3a8a;">Contact Us</h2>
+
+    <input type="text" id="name" placeholder="Your Name">
+    <input type="email" id="email" placeholder="Your Email">
+    <textarea id="msgBox" rows="4" placeholder="Your Message"></textarea>
+
+    <button onclick="sendMsg()">Send Message</button>
+    <p id="msg" class="success"></p>
+</div>
+
+<script>
+function sendMsg() {
+    let name = document.getElementById("name").value;
+
+    if (name === "") {
+        alert("Name is required!");
+        return;
+    }
+
+    document.getElementById("msg").innerHTML =
+        "Message sent! We will contact you soon.";
+}
+</script>
+
+</body>
+</html>

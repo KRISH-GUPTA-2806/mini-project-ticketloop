@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TicketLoop - Home</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+    .features {
+    max-width: 900px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.feature-box {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px #0001;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.feature-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px #0002;
+}
+
+
+.feature-box h3 {
+    color: #1e3a8a;
+}
+
+.steps {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px #0001;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.steps ol {
+    font-size: 18px;
+    line-height: 32px;
+}
+
+/* Step hover transition on each list item */
+.steps ol li {
+    transition: background 0.3s ease, padding-left 0.3s ease;
+    padding: 5px 5px;
+    border-radius: 5px;
+}
+
+.steps ol li:hover {
+    background: #f0f4ff;
+    padding-left: 12px;
+}
+
+.cta {
+    text-align: center;
+    margin: 50px 0;
+}
+
+.cta button {
+    width: auto;
+    padding: 12px 25px;
+    font-size: 18px;
+}
+
+
+       
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <div class="nav-container">
+        <a href="index.html">Home</a>
+        <a href="post.html">Post Ticket</a>
+        <a href="find.html">Find Ticket</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+
+<div class="hero">
+    <h1>Welcome to TicketLoop</h1>
+    <p>Your campus-exclusive platform to exchange unused train tickets easily & safely.</p>
+</div>
+
+
+<h2 style="text-align:center; color:#1e3a8a; margin-top:40px;">Why TicketLoop?</h2>
+
+<div class="features">
+    <div class="feature-box">
+        <h3>Campus Verified</h3>
+        <p>Only your college students can post or claim tickets — fully secure environment.</p>
+    </div>
+
+    <div class="feature-box">
+        <h3>Save Money</h3>
+        <p>Don’t waste money on cancellations. Share your ticket and avoid loss.</p>
+    </div>
+
+    <div class="feature-box">
+        <h3>Quick Match</h3>
+        <p>Find students travelling on the same route instantly with smart filtering.</p>
+    </div>
+</div>
+
+
+<div class="steps">
+    <h2 style="text-align:center; color:#1e3a8a;">How TicketLoop Works</h2>
+    <ol>
+        <li>Post your unused train ticket on the platform.</li>
+        <li>Students from your college can search and match routes.</li>
+        <li>Connect, exchange details, and complete the transfer.</li>
+        <li>Save money & help fellow students travel affordably!</li>
+    </ol>
+</div>
+
+
+<div class="cta">
+    <button onclick="window.location.href='post.html'">Post a Ticket Now</button>
+</div>
+
+</body>
+</html>

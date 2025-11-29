@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Find Ticket - TicketLoop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+<nav>
+    <div class="nav-container">
+        <a href="index.html">Home</a>
+        <a href="post.html">Post Ticket</a>
+        <a href="find.html">Find Ticket</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+
+<div class="form-container">
+    <h2 style="text-align:center; color:#1e3a8a;">Find Tickets</h2>
+
+    <input type="text" id="from" placeholder="From Station">
+    <input type="text" id="to" placeholder="To Station">
+
+    <button onclick="searchTicket()">Search</button>
+
+    <p id="result" style="text-align:center;"></p>
+</div>
+
+<script>
+function searchTicket() {
+    let from = document.getElementById("from").value;
+    let to = document.getElementById("to").value;
+
+    if (from === "" || to === "") {
+        alert("Enter both stations!");
+        return;
+    }
+
+    document.getElementById("result").innerHTML =
+        "Available tickets from " + from + " to " + to + " will appear here.";
+}
+</script>
+
+</body>
+</html>

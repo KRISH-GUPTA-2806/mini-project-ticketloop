@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Post Ticket - TicketLoop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+<nav>
+    <div class="nav-container">
+        <a href="index.html">Home</a>
+        <a href="post.html">Post Ticket</a>
+        <a href="find.html">Find Ticket</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+
+<div class="form-container">
+    <h2 style="text-align:center; color:#1e3a8a;">Post Your Ticket</h2>
+
+    <input type="text" id="name" placeholder="Your Name">
+    <input type="email" id="email" placeholder="College Email">
+    <input type="text" id="from" placeholder="From Station">
+    <input type="text" id="to" placeholder="To Station">
+
+    <select id="type">
+        <option value="">Ticket Type</option>
+        <option>General</option>
+        <option>Sleeper</option>
+        <option>3AC</option>
+        <option>2AC</option>
+    </select>
+
+    <button onclick="submitTicket()">Submit Ticket</button>
+    <p id="msg" class="success"></p>
+</div>
+
+<script>
+function submitTicket() {
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+
+    if (name === "" || email === "" ) {
+        alert("Please fill all fields!");
+        return;
+    }
+    document.getElementById("msg").innerHTML = 
+        "Ticket Posted Successfully!";
+}
+</script>
+
+</body>
+</html>
